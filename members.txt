@@ -1,0 +1,8 @@
+ahmed,25,VIP
+yossef,20,Premium
+zizo,23,Basic
+joo,30,VIP
+malak,16,Basic
+lolo,23,Basic
+yoyo,19,VIP
+ahmed,19,Premium
