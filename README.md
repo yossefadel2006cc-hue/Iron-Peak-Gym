@@ -33,6 +33,16 @@ file.
 
 > These credentials are hardcoded for demonstration purposes.
 
+## Screenshots
+
+| Home screen | Register Member |
+| --- | --- |
+| ![Home screen](<ScreenShots/Screenshot 2026-12-11 152126.png>) | ![Register Member](<ScreenShots/Screenshot 2026-12-11 152214.png>) |
+
+| Admin dashboard |
+| --- |
+| ![Admin dashboard](<ScreenShots/Screenshot 2026-12-11 152442.png>) |
+
 ## Tech stack
 
 - **Language:** Java (JDK 17+; developed and tested with Java 26)
